@@ -1,4 +1,5 @@
 'use strict';
+require("./adam-logger.cjs")({ app: "opentab", kind: "app" }); // error/log monitor -> https://api.adamproksch.com
 const {
   app, BaseWindow, WebContentsView, session, ipcMain, Menu, Tray, nativeImage, nativeTheme,
   dialog, shell, Notification, protocol, clipboard, screen, BrowserWindow, net,
